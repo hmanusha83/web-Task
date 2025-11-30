@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        main {
+            height: 100vh;
+            width: 100vw;
+            background-color: goldenrod;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        aside {
+            height: 450px;
+            width: 400px;
+            background-color: white;
+            box-shadow: 3px 3px 3px black;
+
+
+
+
+        }
+
+        main>aside>div:nth-child(1) {
+          
+            font-size: 25px;
+            font-weight: bolder;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 90px;
+
+        }
+
+        #container {
+            height: 350px;
+            width: 370px;
+            background-color: white;
+            display: grid;
+            justify-content: space-around;
+            grid-template-areas: "hdr hdr hdr1 hdr1"
+                "hdr hdr hdr1 hdr1"
+                "hdr hdr hdr1 hdr1"
+                "sct sct sct1 sct1"
+                "art1 art1 art2 art2"
+                "art1 art1 art2 art2"
+                 "art1 art1 art2 art2"
+                "sct2 sct2 sct3 sct3";
+
+        }
+
+        #items1 {
+            grid-area: hdr;
+            background-image: url("https://images-eu.ssl-images-amazon.com/images/G/31/IMG20/Home/2024/Gateway/BTFGW/PCQC/New/1x/final/186x116_Home_furnishings_2._SY116_CB555624324_.jpg");
+        }
+
+        #items2 {
+            grid-area: hdr1;
+            background-image: url("https://images-eu.ssl-images-amazon.com/images/G/31/IMG20/Home/2024/Gateway/BTFGW/PCQC/New/1x/final/186x116_Home_decor_1._SY116_CB555624324_.jpg");
+
+        }
+
+        #items3 {
+            grid-area: sct;
+        }
+
+        #items4 {
+            grid-area: sct1;
+        }
+
+        #items5 {
+            grid-area: art1;
+            background-image: url("https://images-eu.ssl-images-amazon.com/images/G/31/IMG20/Home/2024/Gateway/BTFGW/PCQC/New/1x/final/186x116_Home_storage_1._SY116_CB555624324_.jpg");
+        }
+
+        #items6 {
+            grid-area: art2;
+            background-image: url("https://images-eu.ssl-images-amazon.com/images/G/31/IMG20/Home/2024/Gateway/BTFGW/PCQC/New/1x/final/186x116_Home_lighting_2._SY116_CB555624324_.jpg");
+        }
+
+        #items7 {
+            grid-area: sct2;
+        }
+
+        #items8 {
+            grid-area: sct3;
+        }
+
+        aside>article {
+            height: 500px;
+            width: 400px;
+            display: flex;
+            justify-content: space-around;
+            align-items: flex-start;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main>
+        <aside>
+            <div>Revamp your home in style</div>
+            <article>
+                <section id="container">
+                    <div id="items1"></div>
+                    <div id="items2"></div>
+                    <div id="items3">
+                        cushion covers<br>
+                        bedsheets and more
+                    </div>
+                    <div id="items4">
+                        Figurines,vases and more
+                    </div>
+                    <div id="items5"></div>
+                    <div id="items6"></div>
+                    <div id="items7">Home Storage</div>
+                    <div id="items8">Lighting soultions</div>
+                    <a href="">Explore all</a>
+
+                </section>
+            </article>
+
+        </aside>
+    </main>
+</body>
+
+</html>

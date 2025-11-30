@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0%;
+        }
+
+        section {
+            /* background-color: aquamarine; */
+            height: 70vh;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        section>div {
+            /* background-color: blueviolet; */
+            height: 70vh;
+            width: 85%;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        section>div>div:nth-child(1) {
+            /* background-color: yellowgreen; */
+            height: 50vh;
+            width: 40%;
+        }
+
+        section>div>div:nth-child(2) {
+            /* background-color: yellowgreen; */
+            height: 50vh;
+            width: 40%;
+            background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScVDj61jsepGE66WsX4FE7wUblwELcD4_wPg&s");
+            background-repeat: no-repeat;
+            background-size: 100% 50vh;
+        }
+
+        /* section>div>div:nth-child(3) {
+            height: 100px;
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            background-color: rgb(222, 173, 113);
+        } */
+
+        section>div>div>div>button:nth-child(1) {
+            width: 100px;
+
+        }
+
+        @media screen and (min-width:481px) and (max-width:768px) {
+            section {
+                height: 70vh;
+                /* color: chartreuse; */
+            }
+
+            section>div {
+                height: 50vh;
+                flex-direction: column;
+                justify-content: space-between;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+    <section>
+        <div>
+            <div>
+                <h1>Lorem ipsum dolor sit amet.</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda adipisci corporis explicabo sint
+                    error ad, consequatur fuga in id, accusamus ea debitis perspiciatis culpa eligendi beatae
+                    voluptates. Aut, numquam expedita?</p>
+            </div>
+            <div>
+                <button>click here</button>
+            </div>
+            <div>
+
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>

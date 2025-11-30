@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0%;
+        }
+        div{
+            height: 900px;
+            width: 100%; 
+            /* background-color: black; */
+        }
+        #sky{
+            height: 450px;
+            width: 100%;
+            /* background-color: aqua; */
+            
+        }
+        .cloud{
+      position:absolute;
+      background:rgba(255,255,255,0.95);
+      border-radius:50px;
+      filter:drop-shadow(0 6px 8px rgba(0,0,0,0.08));
+      opacity:0.95;
+    }
+    .cloud:before, .cloud:after{
+      content:' ';
+      position:absolute;
+      background:inherit;
+      border-radius:60px;
+    }
+    
+    .cloud.c1{width:180px;height:60px;left:-20%;top:10%;animation:clouds 45s linear infinite}
+    .cloud.c1:before{width:70px;height:70px;left:20px;top:-30px}
+    .cloud.c1:after{width:90px;height:90px;left:80px;top:-20px}
+
+    .cloud.c2{width:120px;height:42px;left:5%;top:22%;animation:clouds 30s linear infinite;opacity:0.9}
+    .cloud.c2:before{width:50px;height:50px;left:12px;top:-22px}
+    .cloud.c2:after{width:66px;height:66px;left:62px;top:-18px}
+
+    .cloud.c3{width:240px;height:80px;left:-40%;top:40%;animation:clouds 60s linear infinite;opacity:0.95}
+    .cloud.c3:before{width:100px;height:100px;left:36px;top:-36px}
+    .cloud.c3:after{width:120px;height:120px;left:120px;top:-28px}
+
+    @keyframes clouds{from{transform:translateX(0)} to{transform:translateX(300%)} }
+
+    
+        #grass{
+            height: 450px;
+            width: 100%;
+            background-color: green;
+             justify-content: center;
+            display: flex;
+            align-items: center;
+        }
+        #road{
+            height: 170px;
+            width: 100%;
+            background-color: black;
+      
+            
+         } 
+          .plane{
+      position:absolute;
+      top:12%;
+      left:-20%;
+      width:120px;height:40px;
+      transform-origin:center;
+      animation:plane 18s linear infinite;
+    }   
+            
+    .road .stripe
+    {position:absolute;
+        height:6px;
+        background:linear-gradient(90deg,var(--lane),transparent);
+        width:60%;
+        opacity:0.9;
+}
+    .marker{width:40px;height:6px;background:linear-gradient(90deg,#eee,#ccc);opacity:0.9}
+    .lane-markers{position:absolute;height:6px;width:60%;display:flex;justify-content:space-between;align-items:center}
+
+
+        
+
+    </style>
+</head>
+<body>
+    <div>
+         <div class="scene">
+    <div class="sky">
+      <div class="cloud c1"></div>
+      <div class="cloud c2"></div>
+      <div class="cloud c3"></div>
+        </div>
+         <div class="plane"></div>
+        <div id="grass">
+            <div id="road"></div>
+        </div>
+        
+    </div>
+</body>
+</html>

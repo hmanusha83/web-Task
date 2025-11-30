@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        * {
+            margin: 0;
+        }
+
+        header {
+            height: 60px;
+            width: 100%;
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            box-shadow: 1px 1px 20px rgb(125, 118, 118);
+        }
+
+        nav {
+            height: 60px;
+            width: 100%;
+            background-color: white;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        a {
+            text-decoration: none;
+            color: black;
+
+        }
+
+        nav>div:nth-child(1) {
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        nav>div:nth-child(2) {
+            font-size: 15px;
+            font-weight: bold;
+            width: 40%;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        main {
+            height: 90vh;
+            width: 100vw;
+            background-image: url("https://www.elegantthemes.com/layouts/wp-content/uploads/2018/08/food-catering-05.jpg");
+            background-repeat: no-repeat;
+            background-size: 100vw 90vh;
+        }
+
+        main>div {
+            height: 90vh;
+            width: 75vw;
+            /* background-color: black; */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        main>div>div {
+            height: 500px;
+            width: 45%;
+            display: flex;
+            justify-content: start;
+            align-items: center;
+            /* background-color: blueviolet; */
+        }
+
+        main>div>div>div {
+            height: 300px;
+            width: 85%;
+            /* background-color: aqua; */
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+        }
+
+        h1 {
+            font-size: 60px;
+        }
+
+        button {
+            width: 175px;
+            padding: 20px 10px;
+            background-color: orangered;
+            color: white;
+            border-radius: 5px;
+        }
+
+        body>div:nth-child(3) {
+            height: 100vh;
+            width: 100%;
+            /* background-color: aquamarine; */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+
+        }
+
+        #a {
+            height: 85vh;
+            width: 45%;
+            /* background-color: rgb(188, 69, 69); */
+            background-image: url("https://www.elegantthemes.com/layouts/wp-content/uploads/2018/08/image-001.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        body>div>div {
+            height: 100vh;
+            width: 70%;
+            /* background-color: black; */
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+
+        }
+
+        body>div>div> {
+            height: 80vh;
+            width: 50%;
+            /* background-color: blue; */
+        }
+
+        #b {
+            height: 70vh;
+            width: 40%;
+            /* background-color: bisque; */
+        }
+
+        h2 {
+            font-size: 70px;
+        }
+
+        #b>p {
+            padding-top: 20px;
+            word-spacing: 10px;
+            line-height: 28px;
+        }
+
+        #c {
+            width: 180px;
+            padding: 20px 10px;
+            background-color: orangered;
+            color: white;
+            border-radius: 5px;
+        }
+
+        section {
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        section>div {
+            height: 90vh;
+            width: 90vw;
+            flex-direction: column;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        section>div>div:nth-child(1) {
+
+            height: 50vh;
+            width: 70vw;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: start;
+
+        }
+
+        section>div>div:nth-child(1)>div:nth-child(2) {
+            height: 90vh;
+            width: 30vw;
+            background-image: url("https://www.elegantthemes.com/layouts/wp-content/uploads/2018/08/food-catering-06.jpg");
+            background-repeat: no-repeat;
+            background-size: 500px;
+        }
+
+
+        #ab {
+            height: 10vh;
+            width: 25vw;
+            /* background-color: yellow; */
+            font-size: 60px;
+            font-weight: bold;
+        }
+
+        #ba {
+            height: 15vh;
+            width: 25vw;
+            /* background-color: rgb(47, 103, 167); */
+        }
+
+
+
+        section>div>div:nth-child(2) {
+
+            height: 50vh;
+            width: 70vw;
+            /* background-color: rgb(197, 71, 71); */
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+
+        /* section>div>:nth-child(2)>div:nth-child(4) {
+            height: 30vh;
+            width: 15vw;
+            background-color: yellow;
+            
+        } */
+        section>div>:nth-child(2)>div:nth-child(1) {
+            height: 30vh;
+            width: 15vw;
+            background-color: rgb(245, 244, 244);
+            background-image: url("https://www.elegantthemes.com/layouts/wp-content/uploads/2018/08/catering-icon-08.png");
+            background-repeat: no-repeat;
+
+        }
+
+        h4 {
+            padding-top: 50px;
+        }
+
+
+        section>div>:nth-child(2)>div:nth-child(2) {
+            height: 30vh;
+            width: 15vw;
+            background-color: rgb(245, 244, 244);
+            background-image: url("https://www.elegantthemes.com/layouts/wp-content/uploads/2018/08/catering-icon-03.png");
+            background-repeat: no-repeat;
+
+        }
+
+        section>div>:nth-child(2)>div:nth-child(3) {
+            height: 30vh;
+            width: 15vw;
+            background-color: rgb(245, 244, 244);
+            background-image: url("https://www.elegantthemes.com/layouts/wp-content/uploads/2018/08/catering-icon-06.png");
+            background-repeat: no-repeat;
+
+        }
+        
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div>
+                <a href="">FOOD CATERING LANDING</a>
+            </div>
+            <div>
+                <a href="">Contact</a>
+                <a href="">Menus</a>
+                <a href="">About</a>
+                <a href="">Services</a>
+                <a href="">Home</a>
+                <a href="">Blog </a>
+                <a href="">Landing</a>
+                <i class="fa-solid fa-cart-arrow-down fa-xl"></i>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div>
+            <div>
+                <div>
+                    <h1>Fresh Flavors Creative Catering</h1>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                        labore et dolore magna aliqua. Ut enim ad minim veniam</p>
+                    <button> VIEW OUR MENU</button>
+
+                </div>
+            </div>
+        </div>
+    </main>
+    <div>
+
+        <div>
+            <div id="a"></div>
+            <div id="b">
+                <h2>About Us</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+                    et dolore magna aliqua.
+
+                    quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure
+                    dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Proin eget
+                    tortor risus. Nulla quis lorem ut libero malesuada feugiat. Donec sollicitudin molestie malesuada.
+                    Pellentesque in ipsum id orci porta dapibus.</p>
+                <button id="c">Read More</button>
+            </div>
+
+        </div>
+    </div>
+    <section>
+        <div>
+            <div>
+                <div>
+                    <div id="ab">What We Do</div>
+                    <div id="ba">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                        incididunt ut labore et dolore magna aliqua.</div>
+                </div>
+                <div></div>
+            </div>
+            <div>
+                <div>
+                    <h4>Corporate Events</h4> <br>
+                    Sed porttitor lectus nibh. Curabitur non nulla sit amet nisl tempus convallis quis ac lectus.
+                    Vestibulum ante ipsum primis in faucibus orci
+                    <br><br>more info
+                </div>
+                <div>
+                    <h4>Event Planning</h4><br>
+                    Sed porttitor lectus nibh. Curabitur non nulla sit amet nisl tempus convallis quis ac lectus.
+                    Vestibulum ante ipsum primis in faucibus orci
+                </div>
+                <div>
+                    <h4>Wedding Meals</h4><br>Sed porttitor lectus nibh. Curabitur non nulla sit amet nisl tempus
+                    convallis quis ac lectus. Vestibulum ante ipsum primis in faucibus orci
+                </div>
+            </div>
+            <!-- <div></div> -->
+        </div>
+
+
+        </div>
+        </div>
+    </section>
+    <div>
+        <div></div>
+        <div></div>
+        <div></div>
+    </div>
+</body>
+
+</html>

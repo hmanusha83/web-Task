@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDENT REGISTRATION FORM</title>
+</head>
+
+<body>
+    <CEnter><U>
+            <H1>STUDENT REGISTRATION FORM</H1>
+        </U></CEnter>
+    <form action="" method="" style="background-color: blue;">
+        <fieldset>
+
+
+            <tr>
+                <td><label for="FN">FIRSTNAME</label></td>
+                <td><input type="text" id="FN" placeholder="firstname" maxlength="30" name="FIRSTNAME" required>(max 30
+                    characters a-z and A-Z)</td>
+            </tr>
+            <br>
+            <tr>
+                <td><label for="LN">LASTNAME</label></td>
+                <td><input type="text" id="LN" placeholder="lastname" maxlength="30" name="LASTNAME" required>(max 30
+                    characters a-z and A-Z)</td>
+            </tr><br><br>
+            <tr>
+                <td>
+                    <label for="DOB">Date of Birth</label>
+                </td>
+                <td><input type="date" id="DOB" placeholder="" required></td>
+            </tr><br><br>
+            <tr>
+                <td><label for="E-mail">E-mail</label></td>
+                <td><input type="email" id="E-mail" placeholder="abc@gmail.com" name="E-mail" required></td>
+            </tr><br><br>
+            <tr>
+                <td><label for="gender">Gender</label></td>
+                <td><input type="radio" id="gender" name="gender" value="Male">Male
+                    <input type="radio" id="gender" name="gender" value="FEmale">Female
+                </td>
+            </tr><br><br>
+            <tr>
+                <td>
+                    <label for="Add">ADDRESS</label>
+                </td>
+                <td><input type="Address" id="Add" placeholder="" name="Address" required></td>
+            </tr>
+            <br>
+            <br>
+            <tr>
+                <td><label for="city">CITY</label></td>
+                <td><input type="text" id="city" placeholder="" name="CITY" required>(max 30 characters a-z and A-Z)
+                </td>
+            </tr><br><br>
+            <tr>
+                <td><label for="Pin">PINCODE</label></td>
+                <td><input type="number" id="Pin" placeholder="" required name="PINCODE" maxlength="6">(6 digit number)
+                </td>
+            </tr><br><br>
+            <tr>
+                <td><label for="state">STATE</label></td>
+                <td><input type="text">(max 30 characters a-z and A-Z)</td>
+            </tr><br><br>
+            <tr>
+                <td><label for="Country"> COUNTRY</label></td>
+                <td><input type="text" list="Country" name="Country">
+                    <datalist id="Country"> id andlist should be same in datalist
+                        <option value="India">India</option>
+                        <option value="Srilanka">Srilanka</option>
+                        <option value="Nepal">Nepal</option>
+                        <option value="afghanisthan">afghanisthan</option>
+                        <option value="Saudi Arabia">Saudi Arabia</option>
+                        <option value="Bhutan">Bhutan</option>
+                    </datalist>
+                </td>
+            </tr><br><br>
+            <tr>
+                <td><label for="hobbies">HOBBIES</label></td>
+                <td><input type="checkbox" id="hobbies" name="Hobbies" value="Drawing">Drawing</td>
+                <td><input type="checkbox" id="hobbies" name="Hobbies1" value="Singing">Singing</td>
+                <td><input type="checkbox" id="hobbies" name="Hobbies2" value="Dancing">Dancing</td>
+                <td><input type="checkbox" id="hobbies" name="Hobbies3" value="Sketching">Sketching</td>
+                <td><input type="checkbox" id="hobbies" name="Hobbies4" value="Others">Others</td>
+                <td><input type="text" id="hobbies" name="Hobbies4" value=""></td>
+            </tr><br><br>
+            <tr>
+                <td><label for="qua">QUALIFICATION</label></td>
+                <td>
+                    <table border="1px">
+                        <th>Slno</th>
+                        <th>Examination</th>
+                        <th>Board
+                            <label for="board">board</label>
+                        </th>
+                        <th>Percentage
+                            <label for="per">percentage</label>
+                        </th>
+                        <th>Year of passing
+                            <label for="YOp">year of passing</label>
+                        </th>
+                        <tr>
+                            <td>1</td>
+                            <td>class X</td>
+                            <td>
+                                <input type="text" id="board" name="board">
+                            </td>
+                            <td>
+                                <input type="text" id="per" name="percentage">
+                            </td>
+                            <td>
+                                <input type="text" id="yop" name="year of passing">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>class XII</td>
+                            <td>
+                                <input type="text" id="board" name="board1">
+                            </td>
+                            <td>
+                                <input type="text" id="per" name="percentage1">
+                            </td>
+                            <td>
+                                <input type="text" id="yop" name="year of passing 1">
+                            </td>
+                        </tr>
+                        <tr>
+
+                            <td>3</td>
+                            <td>Graduation</td>
+                            <td>
+                                <input type="text" id="board" name="board2">
+                            </td>
+                            <td>
+                                <input type="text" id="per" name="percentage2">
+                            </td>
+                            <td>
+                                <input type="text" id="yop" name="year of passing 2">
+                            </td>
+                        </tr>
+            </tr>
+            <tr>
+
+                <td>4</td>
+                <td>post Graduation</td>
+                <td>
+                    <input type="text" id="board" name="board3">
+                </td>
+                <td>
+                    <input type="text" id="per" name="percentage3">
+                </td>
+                <td>
+                    <input type="text" id="yop" name="year of passing 3">
+                </td>
+            </tr>
+            </table>
+            </td>
+            </tr><br><br>
+
+            <tr>
+                <td><label for="course applied">COURSE APPLIED FOR</label></td>
+                <td><input type="radio" id="course applied" name="BCA" value="BCA">BCA
+                    <input type="radio" id="course applied" name="B.com" value="B.com">B.com
+                <td><input type="radio" id="course applied" name="B.Sc" value="B.sc">B.Sc
+                <td><input type="radio" id="course applied" name="B.A" value="B.A">B.A
+
+            </tr><br><br>
+            <center>
+                <tr>
+                    <td><button>Submit</button></td>
+                    <td><input type="button" value="cancel"></td>
+                </tr>
+            </center>
+
+
+        </fieldset>
+
+    </form>
+
+</body>
+
+</html>

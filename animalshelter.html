@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animal Shelter</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        header {
+            background: #f7931e;
+            color: #fff;
+            padding: 20px 0;
+        }
+
+        header .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+           word-spacing: 30px;
+        }
+
+        header h1 {
+            font-size: 24px;
+        }
+
+        nav a {
+            margin-left: 20px;
+            font-weight: 500;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: url("https://images.unsplash.com/photo-1506939754500-f27bc71fccd4?q=80&w=1175&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D") center/cover no-repeat;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        .hero .btn {
+            padding: 12px 30px;
+            background: #fff;
+            color: #f7931e;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .hero .btn:hover {
+            background: #e06c00;
+            color: #fff;
+        }
+
+        /* Sections */
+        section {
+            padding: 60px 0;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            font-size: 32px;
+            color: #f7931e;
+        }
+
+        /* About */
+        .about {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .about img {
+            flex: 1 1 400px;
+            border-radius: 10px;
+        }
+
+        .about .content {
+            flex: 1 1 400px;
+        }
+
+        /* Featured Pets */
+        .pets {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .pet-card {
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+
+        .pet-card:hover {
+            transform: scale(1.05);
+        }
+
+        .pet-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .pet-card .info {
+            padding: 15px;
+        }
+
+        .pet-card h3 {
+            margin-bottom: 10px;
+            color: #f7931e;
+        }
+
+        .pet-card p {
+            font-size: 14px;
+            color: #555;
+        }
+
+        /* Services */
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .service-card {
+            background: #f7931e;
+            color: #fff;
+            padding: 20px;
+            flex: 1 1 250px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .service-card h3 {
+            margin-bottom: 10px;
+        }
+
+        /* CTA */
+        .cta {
+            background: #333;
+            color: #fff;
+            text-align: center;
+            padding: 60px 20px;
+            border-radius: 10px;
+        }
+
+        .cta .btn {
+            background: #f7931e;
+            color: #fff;
+            padding: 12px 30px;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        .cta .btn:hover {
+            background: #e06c00;
+        }
+
+        /* Footer */
+        footer {
+            background: #222;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .about {
+                flex-direction: column;
+            }
+
+            .hero h2 {
+                font-size: 32px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1>Happy Paws</h1>
+            <nav>
+                About Pets Services Volunteer
+                <!-- <a href="#about">About</a>
+                <a href="#pets">Pets</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Volunteer</a> -->
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div>
+            <h2>Give Love, Save Lives</h2>
+            <p>Join our mission to help abandoned animals find loving homes.</p>
+            <a href="" class="btn">Adopt Now</a>
+        </div>
+    </section>
+
+   
+    <section id="about">
+        <div class="container about">
+            <img src="https://plus.unsplash.com/premium_photo-1717423160124-2f787aaa060a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="About Us">
+            <div class="content">
+                <h2>About Our Shelter</h2>
+                <p>We are dedicated to rescuing stray and abandoned animals, providing medical care, and finding them loving homes. Our volunteers and staff work tirelessly to ensure every animal gets a second chance.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="pets">
+        <div class="container">
+            <div class="section-title">
+                <h2>Featured Pets</h2>
+            </div>
+            <div class="pets">
+                <div class="pet-card">
+                    <img src="https://www.elegantthemes.com/layouts/wp-content/uploads/2018/06/pet-04.jpg" alt="Pet 1">
+                    <div class="info">
+                        <h3>Buddy</h3>
+                        <p>Friendly and playful, looking for a loving home.</p>
+                    </div>
+                </div>
+                <div class="pet-card">
+                    <img src="https://www.elegantthemes.com/layouts/wp-content/uploads/2018/06/pet-18.jpg" alt="Pet 2">
+                    <div class="info">
+                        <h3>Luna</h3>
+                        <p>Gentle and calm, perfect for families.</p>
+                    </div>
+                </div>
+                <div class="pet-card">
+                    <img src="https://plus.unsplash.com/premium_photo-1710406095520-37a5494975be?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Pet 3">
+                    <div class="info">
+                        <h3>Max</h3>
+                        <p>Active and energetic, loves outdoor adventures.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+    <section id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Services</h2>
+            </div>
+            <div class="services">
+                <div class="service-card">
+                    <h3>Animal Rescue</h3>
+                    <p>Rescuing stray and abandoned animals from the streets.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Medical Care</h3>
+                    <p>Providing proper medical attention and vaccinations.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Adoption</h3>
+                    <p>Finding loving homes for our rescued animals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="cta" id="contact">
+        <h2>Become a Volunteer or Adopt a Pet Today!</h2>
+        <a href="" class="btn">Get Involved</a>
+    </section>
+
+    
+    <footer>
+        <p>&copy; 2025 Happy Paws Animal Shelter. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

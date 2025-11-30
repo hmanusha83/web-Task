@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sky & Road Animation 2</title>
+
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+        }
+
+        /* SKY */
+        .sky {
+            height: 55vh;
+            background: linear-gradient(#74caff, #c3e9ff);
+            position: relative;
+        }
+
+        /* CLOUDS */
+        .cloud {
+            position: absolute;
+            width: 140px;
+            height: 70px;
+            background: white;
+            border-radius: 80px;
+            opacity: 0.9;
+            animation: moveClouds 28s linear infinite;
+        }
+
+        .cloud:nth-child(2) { top: 60px; left: 300px; animation-duration: 32s; }
+        .cloud:nth-child(3) { top: 110px; left: 650px; animation-duration: 37s; }
+
+        @keyframes moveClouds {
+            from { left: -200px; }
+            to { left: 110%; }
+        }
+
+        /* BIRDS */
+        .bird {
+            width: 40px;
+            position: absolute;
+            top: 50px;
+            animation: birdFly 10s linear infinite;
+        }
+
+        @keyframes birdFly {
+            from { right: -80px; }
+            to { right: 110%; }
+        }
+
+        /* GRASS */
+        .grass {
+            height: 15vh;
+            background: #4caf50;
+        }
+
+        /* ROAD */
+        .road {
+            height: 30vh;
+            background: #333;
+            position: relative;
+        }
+         .plane{
+      position:absolute;
+      top:12%;
+      left:-20%;
+      width:120px;height:40px;
+      transform-origin:center;
+      animation:plane 18s linear infinite;}
+
+        
+        .road-lines {
+            position: absolute;
+            top: 50%;
+            width: 100%;
+            height: 8px;
+            background: repeating-linear-gradient(
+                    to right,
+                    rgb(249, 249, 247) 0 45px,
+                    transparent 45px 90px
+            );
+        }
+
+
+        .car {
+            position: absolute;
+            bottom: 25px;
+            width: 90px;
+            animation: carMove 6s linear infinite;
+        }
+
+        .bike {
+            position: absolute;
+            bottom: 70px;
+            width: 80px;
+            animation: bikeMove 7s linear infinite;
+        }
+
+        @keyframes carMove {
+            from { left: -120px; }
+            to { left: 110%; }
+        }
+
+        @keyframes bikeMove {
+            from { right: -120px; }
+            to { right: 110%; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="sky">
+        
+        <div class="cloud"></div>
+        <div class="cloud"></div>
+        <div class="cloud"></div>
+
+        
+        <!-- <img src="https://cdn-icons-png.flaticon.com/512/616/616430.png" class="bird"> -->
+    </div>
+
+    <div class="grass"></div>
+
+    <div class="road">
+        <div class="road-lines"></div>
+
+        
+        <img src="https://cdn-icons-png.flaticon.com/512/3097/3097180.png" class="bike">
+
+        
+        <!-- <img src="https://cdn-icons-png.flaticon.com/512/743/743131.png" class="car"> -->
+    <div class="plane"></div>
+    </div>
+
+
+</body>
+</html>
